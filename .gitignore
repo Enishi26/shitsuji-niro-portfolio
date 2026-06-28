@@ -1,0 +1,11 @@
+# 鍵・機密は絶対に上げない
+.env
+.env.local
+*.key
+*.pem
+# Mac/エディタのゴミ
+.DS_Store
+.vscode/
+.idea/
+*.log
+node_modules/
