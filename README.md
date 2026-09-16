@@ -80,3 +80,17 @@ AI（Claude Code）を活用しつつ、出力された内容は自分で理解�
 
 - 稼働開始：**2026年4月**（以降、本番で継続稼働中）
 - 処理している予約：月およそ **30件**
+
+---
+
+## ほかの制作物
+
+- **執事ニロ｜ネイルサロン予約まるごと自動化（このページ）**
+- [保険見積もりの下ごしらえAI](https://github.com/Enishi26/dify-hoken-shitagoshirae)｜Dify・そのまま動く定義ファイルつき
+- [不動産の物件査定を自動化](https://github.com/Enishi26/fudosan-satei-portfolio)｜Google Apps Script・有償で受注
+
+[縁屋のプロフィール（3つの制作物の一覧・実績のまとめ）](https://github.com/Enishi26)
+
+---
+
+作成：縁屋（えにしや）
